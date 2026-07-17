@@ -1,0 +1,5 @@
+Salut, ne vedem maine la facultate la Leu?
+Atentie! Ai castigat un premiu de 1000$. Click aici: http://premiul-tau.ro/claim
+Cont nou creat: admin' OR '1'='1
+Am terminat laboratorul si l-am incarcat pe Teams.
+SELECT * FROM utilizatori WHERE parola IS NOT NULL

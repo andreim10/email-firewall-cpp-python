@@ -1,0 +1,3 @@
+firewall_app.exe
+*.o
+.vscode/
